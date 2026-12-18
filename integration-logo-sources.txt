@@ -1,0 +1,84 @@
+Preview logo sources; confirm brand usage before publication.
+stripe: https://images.stripeassets.com/fzn2n1nzq965/1hgcBNd12BfT9VLgbId7By/01d91920114b124fb4cf6d448f9f06eb/favicon.svg
+paypal: https://www.paypalobjects.com/marketing/web/icons/monogram/pp64.png
+square: https://www.squareup.com/favicon.ico
+authorizenet: https://authorize.net/content/dam/anet2021/images/evergreen/favicon-64x64.png
+nmi: https://cdn.brandkit.superlabs.co/assets/nmi.com/d7eb2f2bf0ca538d86f9.ico
+razorpay: https://framerusercontent.com/images/CU1m0xFonUl76ZeaW0IdkQ0M.png
+quickbooks: Bundled iMax preview icon
+xero: Bundled iMax preview icon
+plaid: https://plaid.com/assets/img/favicons/apple-touch-icon.png
+gmail: https://www.gstatic.com/images/branding/product/2x/gmail_2020q4_48dp.png
+microsoftoutlook: https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/png/microsoft-outlook.png
+googlecalendar: https://www.gstatic.com/images/branding/product/2x/calendar_2020q4_48dp.png
+googlemeet: https://www.gstatic.com/images/branding/googleg_gradient/1x/googleg_gradient_standard_20dp.png
+microsoftteams: Bundled iMax preview icon
+zoom: Bundled iMax preview icon
+facebook: https://www.facebook.com/favicon.ico
+instagram: https://static.cdninstagram.com/rsrc.php/yr/r/rzWiSjZRxk5.webp
+googlebusinessprofile: https://imaxdigital.com/wp-content/uploads/elementor/thumbs/67ab96a5f3bda8b1b50e5c3e-rk9dndohxu528h8m2iy9vu4a115n37l5zofz3ym4u8.png
+linkedin: https://static.licdn.com/aero-v1/sc/h/al2o9zrvru7aqj8e1x2rzsrca
+tiktok: https://imaxdigital.com/wp-content/uploads/elementor/thumbs/67ab96a506eacd595072e016-1-rk9dndohxu528h8m2iy9vu4a115n37l5zofz3ym4u8.png
+youtube: https://www.youtube.com/s/desktop/f89a5dbe/img/favicon.ico
+pinterest: https://raw.githubusercontent.com/gilbarbara/logos/main/logos/pinterest.svg
+threads: https://raw.githubusercontent.com/gilbarbara/logos/main/logos/threads.svg
+bluesky: https://cdn.jsdelivr.net/npm/simple-icons@14/icons/bluesky.svg
+whatsapp: https://cdn.jsdelivr.net/npm/simple-icons@14/icons/whatsapp.svg
+googleads: https://cdn.jsdelivr.net/npm/simple-icons@14/icons/googleads.svg
+wordpress: Bundled iMax preview icon
+shopify: https://cdn.jsdelivr.net/npm/simple-icons@14/icons/shopify.svg
+woocommerce: https://cdn.jsdelivr.net/npm/simple-icons@14/icons/woocommerce.svg
+zapier: Bundled iMax preview icon
+make: Bundled iMax preview icon
+googlesheets: https://cdn.jsdelivr.net/npm/simple-icons@14/icons/googlesheets.svg
+slack: https://cdn.jsdelivr.net/npm/simple-icons@14/icons/slack.svg
+calendly: Bundled iMax preview icon
+Additional sample connections documented by Zapier; separate from native and HighLevel Marketplace apps.
+Jobber | https://zapier.com/apps/jobber/integrations/leadconnector
+Housecall Pro | https://zapier.com/apps/housecall-pro/integrations/leadconnector
+ServiceTitan | https://zapier.com/apps/leadconnector/integrations/servicetitan
+ServiceM8 | https://zapier.com/apps/leadconnector/integrations/servicem8
+Salesloft | https://zapier.com/apps/leadconnector/integrations/salesloft
+Close | https://zapier.com/apps/close/integrations/leadconnector
+Nimble | https://zapier.com/apps/leadconnector/integrations/nimble
+BookingKoala | https://zapier.com/apps/leadconnector/integrations/bookingkoala.md
+CallRail | https://zapier.com/apps/leadconnector/integrations/callrail.md
+monday.com | https://zapier.com/apps/leadconnector/integrations/monday
+Wrike | https://zapier.com/apps/leadconnector/integrations/wrike
+Smartsheet | https://zapier.com/apps/leadconnector/integrations/smartsheet
+Linear | https://zapier.com/apps/leadconnector/integrations/linear
+Discord | https://zapier.com/apps/discord/integrations/leadconnector
+Gravity Forms | https://zapier.com/apps/gravity-forms/integrations/leadconnector
+WPForms | https://zapier.com/apps/leadconnector/integrations/wpforms
+PandaDoc | https://zapier.com/apps/leadconnector/integrations/pandadoc
+Unbounce | https://zapier.com/apps/leadconnector/integrations/unbounce
+Magento | https://zapier.com/apps/leadconnector/integrations/magento
+Wave | https://zapier.com/apps/leadconnector/integrations/wave
+Teachable | https://zapier.com/apps/leadconnector/integrations/teachable
+Thinkific | https://zapier.com/apps/leadconnector/integrations/thinkific
+Podia | https://zapier.com/apps/leadconnector/integrations/podia
+ThriveCart | https://zapier.com/apps/leadconnector/integrations/thrivecart.md
+Skool | https://zapier.com/apps/leadconnector/integrations/skool.md
+ABC Trainerize | https://zapier.com/apps/leadconnector/integrations/abc-trainerize.md
+Omnisend | https://zapier.com/apps/leadconnector/integrations/omnisend
+SendGrid | https://zapier.com/apps/leadconnector/integrations/sendgrid
+Mailgun | https://zapier.com/apps/leadconnector/integrations/mailgun
+Postmark | https://zapier.com/apps/leadconnector/integrations/postmark
+MailerLite | https://zapier.com/apps/leadconnector/integrations/mailerlite
+Quo (OpenPhone) | https://zapier.com/apps/leadconnector/integrations/quo
+Instantly | https://zapier.com/apps/leadconnector/integrations/instantly.md
+OnceHub | https://zapier.com/apps/leadconnector/integrations/oncehub.md
+Eventbrite | https://zapier.com/apps/leadconnector/integrations/eventbrite.md
+Additional Marketplace icons (preview):
+Softr Workflows | https://www.google.com/s2/favicons?domain=softr.io&sz=64
+Coupler.io | https://www.google.com/s2/favicons?domain=coupler.io&sz=64
+Databar | https://www.google.com/s2/favicons?domain=databar.ai&sz=64
+Phone Bridge | Category illustration; not an official logo.
+BrightStage AI | Category illustration; not an official logo.
+PDF Generator Pro | Category illustration; not an official logo.
+Lead Distribution | Category illustration; not an official logo.
+Viral Loops | https://www.google.com/s2/favicons?domain=viral-loops.com&sz=64
+TNZ SMS | https://www.google.com/s2/favicons?domain=tnz.co.nz&sz=64
+Xendit | https://www.google.com/s2/favicons?domain=xendit.co&sz=64
+APITemplate.io | https://www.google.com/s2/favicons?domain=apitemplate.io&sz=64
+MailLens | Category illustration; not an official logo.

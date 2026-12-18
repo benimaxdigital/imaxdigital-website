@@ -1,0 +1,60 @@
+IMAX DIGITAL WEBSITE PREVIEW V35
+
+Vista previa
+Abre index.html desde esta carpeta. Las 26 páginas comparten la carpeta assets.
+El contenido público está en inglés. Las fuentes, las fotografías,
+los fotogramas de las demos y los logos de las herramientas se sirven localmente.
+Los vídeos, la agenda, el CRM, el chat y los formularios de iMax requieren internet.
+
+Publicación estática
+Sube los archivos HTML de la raíz y la carpeta assets al directorio público de
+cPanel. Conserva las rutas relativas. No se necesitan dependencias de producción.
+Para cambios de navegación y pie, edita scripts/partials/header.html o
+scripts/partials/footer.html y ejecuta node scripts/sync-layout.mjs desde aquí.
+El script actualiza el HTML distribuido. Los parciales y el script son archivos
+de mantenimiento y pueden quedarse en la copia de trabajo o en GitHub.
+
+Portafolio de la portada
+En index.html, busca la sección customer-reviews. Los tres bloques project-card
+contienen por separado su imagen, categoría, nombre con enlace y descripción.
+Cada portada se puede sustituir cambiando la ruta y dimensiones de su imagen.
+La selección provisional reutiliza capturas del portafolio de iMax.
+
+Saludo de temporada
+En index.html, busca la sección con id="holiday-greeting". Agrega el atributo
+hidden en su etiqueta de apertura para ocultarla después de las fiestas.
+Quita ese atributo para volver a mostrarla. El CTA final conserva su acceso
+a la agenda durante ambos estados.
+
+Contenido pendiente de aprobación
+Los precios, las inclusiones y los avisos comerciales se basan en V32. La oferta
+de 100 cuentas por $399 sigue marcada como borrador privado. El bloque de
+comisiones conserva las hipótesis de V32 y el enlace de afiliación abre un correo.
+La página About y la portada tienen comentarios editoriales para añadir biografías
+y testimonios aprobados. Los enlaces de Términos y Privacidad se pueden añadir
+en el pie cuando se publiquen. El número mostrado en Contact de iMax y su enlace
+telefónico difieren. La vista previa ofrece correo, formulario, soporte y agenda.
+En Pricing, las celdas de implementación que requieren confirmación se marcan
+con «Confirm setup scope». Los detalles pendientes de afiliación se recogen
+en affiliate-launch-notes.txt.
+
+Fuentes oficiales
+iMax Digital, logotipo, integraciones y redes: https://imaxdigital.com/
+Formulario general: https://imaxdigital.com/contact-us/
+Portadas Frenzy Brewing, Lani & Stone Salon y Turf Defenders del portafolio:
+https://imaxdigital.com/website-projects-2/
+Los fotogramas en assets/demo provienen de los 16 vídeos enlazados en demos.html.
+Los logos de terceros conservan las fuentes indicadas en los archivos de V32.
+Las licencias de las fuentes están en assets/fonts.
+
+Dirección visual
+Cheerzy: https://www.behance.net/gallery/246595303/Employee-Engagement-Platform-Cheerzy
+Framebox: https://www.framebox.co/
+Flowbox: https://insideers.com/clients/flowbox/
+Indigo Studio: https://dribbble.com/shots/25982877-Indigo-Studio-Creative-Design-Agency-Landing-Page-Website
+
+Fotografía de ambientación
+Recursos WebP creados con la herramienta integrada de generación de imágenes.
+Los pies de foto identifican las imágenes editoriales como ilustrativas.
+Las indicaciones de generación y los nombres de archivo están en
+assets/images/photography-sources.txt.

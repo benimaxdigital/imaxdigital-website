@@ -1,0 +1,113 @@
+Logo and icon sources for the private review draft. Confirm each brand’s usage guidelines before public launch.
+
+quickbooks: https://cdn.jsdelivr.net/npm/simple-icons@14/icons/quickbooks.svg
+freshbooks: https://www.freshbooks.com/favicon.ico
+wave: https://cdn.prod.website-files.com/62446230dcb514b828a6e237/67dc615447285df192591015_favicon.png
+xero: https://cdn.jsdelivr.net/npm/simple-icons@14/icons/xero.svg
+hubspot: https://cdn.jsdelivr.net/npm/simple-icons@14/icons/hubspot.svg
+salesforce: https://cdn.jsdelivr.net/npm/simple-icons@14/icons/salesforce.svg
+pipedrive: https://raw.githubusercontent.com/gilbarbara/logos/main/logos/pipedrive.svg
+zoho: https://cdn.jsdelivr.net/npm/simple-icons@14/icons/zoho.svg
+trello: https://cdn.jsdelivr.net/npm/simple-icons@14/icons/trello.svg
+asana: https://cdn.jsdelivr.net/npm/simple-icons@14/icons/asana.svg
+clickup: https://cdn.jsdelivr.net/npm/simple-icons@14/icons/clickup.svg
+wix: https://cdn.jsdelivr.net/npm/simple-icons@14/icons/wix.svg
+squarespace: https://cdn.jsdelivr.net/npm/simple-icons@14/icons/squarespace.svg
+wordpress: https://cdn.jsdelivr.net/npm/simple-icons@14/icons/wordpress.svg
+hostinger: https://cdn.jsdelivr.net/npm/simple-icons@14/icons/hostinger.svg
+clickfunnels: https://www.clickfunnels.com/favicon.ico
+leadpages: https://www.leadpages.com/favicon.ico
+typeform: https://cdn.jsdelivr.net/npm/simple-icons@14/icons/typeform.svg
+jotform: https://www.jotform.com/favicon.ico
+mailchimp: https://cdn.jsdelivr.net/npm/simple-icons@14/icons/mailchimp.svg
+activecampaign: https://www.activecampaign.com/favicon.ico
+mailerlite: https://mailerlite.com/site/themes/new/img/favicons/apple-touch-icon.png
+constantcontact: https://www.constantcontact.com/favicon.ico
+calendly: https://cdn.jsdelivr.net/npm/simple-icons@14/icons/calendly.svg
+acuityscheduling: https://www.acuityscheduling.com/favicon.ico
+zapier: https://cdn.jsdelivr.net/npm/simple-icons@14/icons/zapier.svg
+make: https://cdn.jsdelivr.net/npm/simple-icons@14/icons/make.svg
+zoom: https://cdn.jsdelivr.net/npm/simple-icons@14/icons/zoom.svg
+microsoftteams: https://cdn.jsdelivr.net/npm/simple-icons@9/icons/microsoftteams.svg
+ringcentral: https://www.ringcentral.com/favicon.ico
+dialpad: https://www.dialpad.com/favicon.ico
+intercom: https://cdn.jsdelivr.net/npm/simple-icons@14/icons/intercom.svg
+zendesk: https://cdn.jsdelivr.net/npm/simple-icons@14/icons/zendesk.svg
+manychat: https://cdn.brandkit.superlabs.co/assets/manychat.com/e5cecd076d98f9d3d7e8.svg
+buffer: https://cdn.jsdelivr.net/npm/simple-icons@14/icons/buffer.svg
+hootsuite: https://cdn.jsdelivr.net/npm/simple-icons@14/icons/hootsuite.svg
+docusign: https://www.docusign.com/favicon.ico
+pandadoc: https://cdn.brandkit.superlabs.co/assets/pandadoc.com/259e08fd655421b199e6.svg
+birdeye: https://cdn2.birdeye.com/version2/favicons/apple-touch-icon.png?v=eE5Y5nEK68
+podium: https://www.podium.com/favicon.ico
+kajabi: https://cdn.prod.website-files.com/693317e747432cd054b3bdc6/693318c0a295b7e00335013a_Dark.png
+hotmart: https://hotmart.com/static/app-hotmart-next/images/icons/favicon.ico
+firstpromoter: https://webcdn.firstpromoter.com/cdn-cgi/image/format=auto,quality=80,metadata=none/prod/2026/11/app-icon-512-150x150.png
+rewardful: https://cdn.prod.website-files.com/6041705a8ccb775007a2e651/6049b263e00a9f66437c8b0e_favicon-32x32.png
+Additional comparison icons (fetched for preview; trademarks belong to their owners):
+zoho.com | https://www.google.com/s2/favicons?domain=zoho.com&sz=64
+invoiceninja.com | https://www.google.com/s2/favicons?domain=invoiceninja.com&sz=64
+honeybook.com | https://www.google.com/s2/favicons?domain=honeybook.com&sz=64
+hellobonsai.com | https://www.google.com/s2/favicons?domain=hellobonsai.com&sz=64
+dubsado.com | https://www.google.com/s2/favicons?domain=dubsado.com&sz=64
+close.com | https://www.close.com/favicon.ico
+keap.com | https://www.google.com/s2/favicons?domain=keap.com&sz=64
+copper.com | https://www.google.com/s2/favicons?domain=copper.com&sz=64
+monday.com | https://www.google.com/s2/favicons?domain=monday.com&sz=64
+nutshell.com | https://www.google.com/s2/favicons?domain=nutshell.com&sz=64
+nimble.com | https://www.google.com/s2/favicons?domain=nimble.com&sz=64
+notion.com | https://www.notion.so/images/favicon.ico
+webflow.com | https://webflow.com/favicon.ico
+unbounce.com | https://www.google.com/s2/favicons?domain=unbounce.com&sz=64
+instapage.com | https://www.google.com/s2/favicons?domain=instapage.com&sz=64
+carrd.co | https://www.google.com/s2/favicons?domain=carrd.co&sz=64
+gravityforms.com | https://www.google.com/s2/favicons?domain=gravityforms.com&sz=64
+wpforms.com | https://www.google.com/s2/favicons?domain=wpforms.com&sz=64
+tally.so | https://www.google.com/s2/favicons?domain=tally.so&sz=64
+brevo.com | https://www.google.com/s2/favicons?domain=brevo.com&sz=64
+kit.com | https://www.google.com/s2/favicons?domain=kit.com&sz=64
+getresponse.com | https://www.google.com/s2/favicons?domain=getresponse.com&sz=64
+campaignmonitor.com | https://www.google.com/s2/favicons?domain=campaignmonitor.com&sz=64
+emailoctopus.com | https://www.google.com/s2/favicons?domain=emailoctopus.com&sz=64
+setmore.com | https://www.google.com/s2/favicons?domain=setmore.com&sz=64
+simplybook.me | https://www.google.com/s2/favicons?domain=simplybook.me&sz=64
+quo.com | https://www.google.com/s2/favicons?domain=quo.com&sz=64
+grasshopper.com | https://www.google.com/s2/favicons?domain=grasshopper.com&sz=64
+aircall.io | https://www.google.com/s2/favicons?domain=aircall.io&sz=64
+nextiva.com | https://www.google.com/s2/favicons?domain=nextiva.com&sz=64
+front.com | https://www.google.com/s2/favicons?domain=front.com&sz=64
+helpscout.com | https://www.google.com/s2/favicons?domain=helpscout.com&sz=64
+later.com | https://www.google.com/s2/favicons?domain=later.com&sz=64
+sproutsocial.com | https://www.google.com/s2/favicons?domain=sproutsocial.com&sz=64
+signnow.com | https://www.google.com/s2/favicons?domain=signnow.com&sz=64
+sign.dropbox.com | https://www.google.com/s2/favicons?domain=sign.dropbox.com&sz=64
+thinkific.com | https://www.google.com/s2/favicons?domain=thinkific.com&sz=64
+teachable.com | https://www.google.com/s2/favicons?domain=teachable.com&sz=64
+circle.so | https://www.google.com/s2/favicons?domain=circle.so&sz=64
+trainual.com | https://www.google.com/s2/favicons?domain=trainual.com&sz=64
+jobber.com | https://www.google.com/s2/favicons?domain=jobber.com&sz=64
+housecallpro.com | https://www.google.com/s2/favicons?domain=housecallpro.com&sz=64
+servicetitan.com | https://www.google.com/s2/favicons?domain=servicetitan.com&sz=64
+servicem8.com | https://www.google.com/s2/favicons?domain=servicem8.com&sz=64
+salesloft.com | https://www.google.com/s2/favicons?domain=salesloft.com&sz=64
+callrail.com | https://www.google.com/s2/favicons?domain=callrail.com&sz=64
+bookingkoala.com | https://www.google.com/s2/favicons?domain=bookingkoala.com&sz=64
+wrike.com | https://www.google.com/s2/favicons?domain=wrike.com&sz=64
+smartsheet.com | https://www.google.com/s2/favicons?domain=smartsheet.com&sz=64
+linear.app | https://www.google.com/s2/favicons?domain=linear.app&sz=64
+discord.com | https://www.google.com/s2/favicons?domain=discord.com&sz=64
+pandadoc.com | https://www.google.com/s2/favicons?domain=pandadoc.com&sz=64
+business.adobe.com | https://www.google.com/s2/favicons?domain=business.adobe.com&sz=64
+waveapps.com | https://www.google.com/s2/favicons?domain=waveapps.com&sz=64
+podia.com | https://www.google.com/s2/favicons?domain=podia.com&sz=64
+thrivecart.com | https://www.google.com/s2/favicons?domain=thrivecart.com&sz=64
+skool.com | https://www.google.com/s2/favicons?domain=skool.com&sz=64
+trainerize.com | https://www.google.com/s2/favicons?domain=trainerize.com&sz=64
+omnisend.com | https://www.google.com/s2/favicons?domain=omnisend.com&sz=64
+sendgrid.com | https://www.google.com/s2/favicons?domain=sendgrid.com&sz=64
+mailgun.com | https://www.google.com/s2/favicons?domain=mailgun.com&sz=64
+postmarkapp.com | https://www.google.com/s2/favicons?domain=postmarkapp.com&sz=64
+mailerlite.com | https://www.google.com/s2/favicons?domain=mailerlite.com&sz=64
+instantly.ai | https://www.google.com/s2/favicons?domain=instantly.ai&sz=64
+oncehub.com | https://www.google.com/s2/favicons?domain=oncehub.com&sz=64
+eventbrite.com | https://www.google.com/s2/favicons?domain=eventbrite.com&sz=64
